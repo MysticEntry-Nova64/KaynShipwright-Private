@@ -23,4 +23,4 @@ These notes track Shipwright through **2.0.1**. The original v2.0.1 Windows down
 | [0.1.1](release-0.1.1.md) | Canvas size reference |
 | [0.1.0](release-0.1.0.md) | Initial layout prototype |
 
-The [original release records](https://github.com/MysticEntry-Nova64/KaynShipwright/releases) document the versions that were distributed. The historical source tags identify runtime snapshots. The archive review found no 1.0.0 or 1.0.1 artifact.
+The version links above open the release notes retained with this source. The archive review found no 1.0.0 or 1.0.1 artifact.
