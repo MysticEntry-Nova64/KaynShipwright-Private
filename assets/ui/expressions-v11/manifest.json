@@ -1,0 +1,60 @@
+{
+  "master": "../../source/shipwright-expression-master-v11.kra",
+  "masterSha256": "ce18984080872fa869dab5aedba1b9e318d04cec92c4fc2db08f69ecd8a982b4",
+  "copies": [
+    {
+      "expression": "gentle",
+      "size": 110,
+      "file": "gentle-110.png",
+      "sha256": "30f014e18c576a6591ed22b0dfadbad48d619c7d97c34ddbb5471d6ece65ff12"
+    },
+    {
+      "expression": "gentle",
+      "size": 144,
+      "file": "gentle-144.png",
+      "sha256": "86bc77502ed0e5c861172ca55d234fb5d2c271ad22d13e1562c60f9bc31e358f"
+    },
+    {
+      "expression": "gentle",
+      "size": 160,
+      "file": "gentle-160.png",
+      "sha256": "0a63264aa4ba92fa9bc6dc7f6940e38d344fa9db24198a949a1211137ad093aa"
+    },
+    {
+      "expression": "wink",
+      "size": 110,
+      "file": "wink-110.png",
+      "sha256": "bb494b9600b1364d44cff63baa2f3fbf22cdab4407ce75d96c0ef06739527159"
+    },
+    {
+      "expression": "wink",
+      "size": 144,
+      "file": "wink-144.png",
+      "sha256": "4eb41a4293f3ba576d1a9badd40909ef649bf2ff2dc0e60a202b38fd2270eddc"
+    },
+    {
+      "expression": "wink",
+      "size": 160,
+      "file": "wink-160.png",
+      "sha256": "c1b514525949c0f787a2f286d2cfeaedd893c417f4d8ab0333eaf775dde0aff5"
+    },
+    {
+      "expression": "serious",
+      "size": 110,
+      "file": "serious-110.png",
+      "sha256": "d2bc96d91cc997151528eb87e9b430689de6480b1ffd3725dfa1ae3ae1909a98"
+    },
+    {
+      "expression": "serious",
+      "size": 144,
+      "file": "serious-144.png",
+      "sha256": "863b245f8952fa7362341d0a21f87adf56f4eb7a526c2b4f05c800228539cb37"
+    },
+    {
+      "expression": "serious",
+      "size": 160,
+      "file": "serious-160.png",
+      "sha256": "73722c77ccaefc821949bf883ae62e2576dd78a4b3c3bc7486a195276d8e8edb"
+    }
+  ]
+}
