@@ -1,6 +1,6 @@
 # Release history
 
-[Download releases](https://github.com/MysticEntry-Nova64/KaynShipwright/releases). Current stable: **2.0.1**. Earlier prototypes and the Studio preview are labeled prereleases. Historical releases preserve their limitations; they do not inherit current test results.
+These notes track Shipwright through **2.0.1**. The original v2.0.1 Windows download was retired because it bundled five Starsector reference sprites. The [current source and build instructions](../README.md#tested-source) produce an editor that ships Verdant and reads those references from a player's own installation. Earlier prototypes and the Studio preview were prereleases.
 
 | Version | Change |
 | --- | --- |
@@ -23,4 +23,4 @@
 | [0.1.1](release-0.1.1.md) | Canvas size reference |
 | [0.1.0](release-0.1.0.md) | Initial layout prototype |
 
-The archive contains every distinct retained version found for this publication. No 1.0.0 or 1.0.1 artifact was available, so none was reconstructed or relabeled. Historical portable archives exclude non-runtime private documentation/scripts; their application code and required assets match the retained payload. Source tags for these archives identify runtime snapshots rather than pretending to recover missing TypeScript.
+The [original release records](https://github.com/MysticEntry-Nova64/KaynShipwright/releases) document the versions that were distributed. The historical source tags identify runtime snapshots. The archive review found no 1.0.0 or 1.0.1 artifact.

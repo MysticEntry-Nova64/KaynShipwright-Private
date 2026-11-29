@@ -10,6 +10,8 @@ Offline Starsector hull-layout editor · Windows x64 · **2.0.1**
 
 </div>
 
+![Verdant in Shipwright. A weapon mount turns and its firing arc narrows, a collision vertex moves, the shield radius changes, and the design package opens for export review.](docs/images/shipwright-showcase.gif)
+
 | Missing-installation guide | Farewell close dialog |
 | --- | --- |
 | ![2.0.1 Oops guide with fixed v11 Wink](docs/images/shipwright-2.0.1-oops.png) | ![2.0.1 close dialog with v4 farewell salute](docs/images/shipwright-2.0.1-close.png) |
@@ -18,7 +20,7 @@ Actual 2.0.1 packaged application captures; legacy appearance preferences do not
 
 ## Start building
 
-1. Build the private checkout using the commands below. In the resulting portable folder, run **Kayn Shipwright.exe**.
+1. Follow the [build instructions](#tested-source) to launch the editor from source. To create a portable Windows folder, run `npm run package`, then open **Kayn Shipwright.exe** inside it.
 2. Use **Open / import** to open a project, import a PNG, browse Starsector ships, or load the example. PNG batches can be dropped anywhere in the window.
 3. Select a mount or choose **Weapons**, **Engines**, **Shield**, or **Collision bounds**. Edit with handles or exact fields. Undo and Redo track completed edits.
 4. **Save project** keeps an editable `.shipwright.json` with its embedded sprite. **Review export** checks the chosen scope and format before the destination step.
@@ -73,13 +75,13 @@ I thought a larger canvas should remain an easy choice, so Canvas focus reuses t
 
 ## Develop and verify
 
-### Tested private source
+### Tested source
 
 The tested source revision is `b1f0cab7b256f117a2506571bd8538b8d55ea110`. To reproduce it from a clone, use `git switch --detach b1f0cab7b256f117a2506571bd8538b8d55ea110` and run the commands below from the repository root. The Shipwright project maintainer owns the verification record.
 
 On Windows x64, a fresh locked restore and build passed all 74 unit tests. The portable application opened the original 23-mount Verdant demo and passed the unsaved-close check. All five class comparisons passed on a profile without a game installation and on a separate profile with the five locally installed sprites. The application archive contained 31 files, including Verdant and four UI PNGs. It contained no stock game sprites, editable masters or historical screenshots. Packaging a renamed stock Talon in place of Verdant failed. These checks cover the editor and its portable build; game playtesting was outside this verification.
 
-Use a Node runtime that supports direct TypeScript execution (Node 26.13.0 was used for 2.0.1). The private baseline was checked on Windows x64 with Node 26.13.1 and npm 12.2.3. Dependencies are pinned in `package-lock.json`.
+Use a Node runtime that supports direct TypeScript execution. The source revision above was tested on Windows x64 with Node 26.13.1 and npm 12.2.3. Dependencies are pinned in `package-lock.json`.
 
 Follow the [working standards](docs/working-standards.md) for ownership, file preservation,
 failure/recovery checks and evidence. `npm run test:persistence` runs the focused file
