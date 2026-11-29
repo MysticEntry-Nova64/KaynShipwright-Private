@@ -73,6 +73,12 @@ I thought a larger canvas should remain an easy choice, so Canvas focus reuses t
 
 ## Develop and verify
 
+### Tested private source
+
+The tested source revision is `b1f0cab7b256f117a2506571bd8538b8d55ea110`. To reproduce it from a clone, use `git switch --detach b1f0cab7b256f117a2506571bd8538b8d55ea110` and run the commands below from the repository root. The Shipwright project maintainer owns the verification record.
+
+On Windows x64, a fresh locked restore and build passed all 74 unit tests. The portable application opened the original 23-mount Verdant demo and passed the unsaved-close check. All five class comparisons passed on a profile without a game installation and on a separate profile with the five locally installed sprites. The application archive contained 31 files, including Verdant and four UI PNGs. It contained no stock game sprites, editable masters or historical screenshots. Packaging a renamed stock Talon in place of Verdant failed. These checks cover the editor and its portable build; game playtesting was outside this verification.
+
 Use a Node runtime that supports direct TypeScript execution (Node 26.13.0 was used for 2.0.1). The private baseline was checked on Windows x64 with Node 26.13.1 and npm 12.2.3. Dependencies are pinned in `package-lock.json`.
 
 Follow the [working standards](docs/working-standards.md) for ownership, file preservation,
